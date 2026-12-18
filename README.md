@@ -18,7 +18,7 @@ Terraform module for [WafCharm](https://www.wafcharm.com/jp/) IAM Role - creates
 
 ```hcl
 module "wafcharm" {
-  source = "github.com/topotal/terraform-aws-wafcharm"
+  source = "github.com/topotal/terraform-aws-wafcharm?ref=v0.1.2" # pin a release tag
 
   env                          = "production"
   wafcharm_trusted_account_ids = ["123456789012"]  # From WafCharm console
