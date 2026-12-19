@@ -14,6 +14,10 @@ jobs:
   tagpr:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    # Skip (instead of failing) until the release GitHub App is configured.
+    # RELEASE_APP_CLIENT_ID is a repository variable (not secret) so that it can be read here;
+    # the private key stays in the release environment.
+    if: vars.RELEASE_APP_CLIENT_ID != ''
     # The release environment only allows the main branch, so the App key below
     # cannot be read from any other branch or workflow.
     environment: release
