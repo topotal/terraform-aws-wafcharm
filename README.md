@@ -18,7 +18,7 @@ Terraform module for [WafCharm](https://www.wafcharm.com/jp/) IAM Role - creates
 
 ```hcl
 module "wafcharm" {
-  source = "github.com/topotal/terraform-aws-wafcharm"
+  source = "github.com/topotal/terraform-aws-wafcharm?ref=v0.1.2" # pin a release tag
 
   env                          = "production"
   wafcharm_trusted_account_ids = ["123456789012"]  # From WafCharm console
@@ -37,14 +37,14 @@ module "wafcharm" {
 
 | Name                                                                     | Version   |
 | ------------------------------------------------------------------------ | --------- |
-| <a name="requirement_terraform"></a> [terraform](#requirement_terraform) | ~> 1.13.0 |
-| <a name="requirement_aws"></a> [aws](#requirement_aws)                   | ~> 6.17.0 |
+| <a name="requirement_terraform"></a> [terraform](#requirement_terraform) | >= 1.13.0 |
+| <a name="requirement_aws"></a> [aws](#requirement_aws)                   | >= 6.17.0 |
 
 ## Providers
 
 | Name                                             | Version   |
 | ------------------------------------------------ | --------- |
-| <a name="provider_aws"></a> [aws](#provider_aws) | ~> 6.17.0 |
+| <a name="provider_aws"></a> [aws](#provider_aws) | >= 6.17.0 |
 
 ## Modules
 
@@ -80,3 +80,7 @@ No modules.
 | <a name="output_wafcharm_role_name"></a> [wafcharm_role_name](#output_wafcharm_role_name) | IAM Role name for WafCharm                           |
 
 <!-- END_TF_DOCS -->
+
+## Security
+
+See [SECURITY.md](SECURITY.md) for how to report a vulnerability.

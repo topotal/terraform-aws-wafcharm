@@ -1,0 +1,9 @@
+# Changes to any file require a review from a code owner (enforced by the main branch ruleset).
+*               @topotal/all
+
+# Workflows, ownership rules and release config are the most sensitive paths:
+# a malicious workflow could exfiltrate the release token.
+/.github/       @topotal/all
+/.tagpr         @topotal/all
+# tagpr's release PR updates CHANGELOG.md, so its owners decide who can release.
+/CHANGELOG.md   @topotal/all
