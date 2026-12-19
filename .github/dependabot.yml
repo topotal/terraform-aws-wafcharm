@@ -9,9 +9,3 @@ updates:
     groups:
       github-actions:
         patterns: ["*"]
-  - package-ecosystem: terraform
-    directory: /
-    schedule:
-      interval: weekly
-    cooldown:
-      default-days: 7
