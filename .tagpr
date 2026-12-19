@@ -1,8 +1,0 @@
-# config file for the tagpr in git config format
-# see https://github.com/Songmu/tagpr
-[tagpr]
-	vPrefix = true
-	releaseBranch = main
-	versionFile = -
-	changelog = true
-	release = true
